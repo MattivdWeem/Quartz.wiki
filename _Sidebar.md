@@ -6,4 +6,4 @@
 
 
 ### Chisel
-* .. pages to chissel
+* [Chisel Into](https://github.com/MattivdWeem/Quartz/wiki/Chisel)
