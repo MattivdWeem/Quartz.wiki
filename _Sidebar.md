@@ -6,4 +6,6 @@
 
 
 ### Chisel
-* [Chisel Into](https://github.com/MattivdWeem/Quartz/wiki/Chisel)
+* [Chisel Info](https://github.com/MattivdWeem/Quartz/wiki/Chisel)
+* Chissel commands
+* Extend Chissel
